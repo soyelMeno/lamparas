@@ -1,0 +1,592 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AC Letreros — Lámparas Personalizadas de Acrílico LED</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@200..400,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container overflow-x-hidden">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- ENCABEZADO DISCRETO -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl h-16 md:h-20 flex items-center justify-between gap-gutter-md">
+        <a href="#inicio" class="flex items-center shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary rounded-sm" aria-label="AC Letreros Inicio">
+          <img src="assets/logo.png" alt="AC Letreros" class="h-5 md:h-6 w-auto object-contain logo-on-light">
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Navegación principal">
+          <a href="#como-funciona" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Cómo funciona</span>
+          </a>
+          <a href="#galeria" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Galería</span>
+          </a>
+          <a href="#caracteristicas" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Detalles</span>
+          </a>
+          <a href="#tu-pedido" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Tu pedido</span>
+          </a>
+          <a href="#resenas" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Reseñas</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a data-whatsapp-cta href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-light-primary hover:text-light-secondary transition-colors duration-state-change px-gutter-sm py-gutter-xs">
+            <span data-design-text-token="label-sm">WhatsApp</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_outward</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú móvil desplegable -->
+      <nav id="mobile-menu" hidden class="md:hidden bg-light-surface-container-low border-t border-light-outline-variant px-page-margin py-gutter-lg" aria-label="Menú móvil">
+        <div class="flex flex-col gap-gutter-md">
+          <a href="#como-funciona" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-gutter-xs">
+            <span data-design-text-token="body-lg">Cómo funciona</span>
+          </a>
+          <a href="#galeria" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-gutter-xs">
+            <span data-design-text-token="body-lg">Galería</span>
+          </a>
+          <a href="#caracteristicas" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-gutter-xs">
+            <span data-design-text-token="body-lg">Detalles del producto</span>
+          </a>
+          <a href="#tu-pedido" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-gutter-xs">
+            <span data-design-text-token="body-lg">Tu pedido</span>
+          </a>
+          <a href="#resenas" class="mobile-nav-link font-body text-body-lg text-light-on-surface py-gutter-xs">
+            <span data-design-text-token="body-lg">Reseñas</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECCIÓN 01 — HERO -->
+      <section id="inicio" class="pt-gutter-lg pb-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-section-sm items-center">
+            <!-- Imagen protagonista del producto real -->
+            <div class="lg:col-span-7 lg:order-2">
+              <div class="relative rounded-lg overflow-hidden bg-light-surface-container">
+                <img src="images/image_1.png" alt="Lámpara personalizada de acrílico con grabado de pareja e iluminación LED cálida sobre mesa de madera" class="w-full aspect-[4/5] sm:aspect-square lg:aspect-[5/4] object-cover">
+              </div>
+            </div>
+
+            <!-- Narrativa emocional y CTA único -->
+            <div class="lg:col-span-5 lg:order-1 flex flex-col items-start gap-gutter-lg">
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Hay momentos que merecen quedarse.</h1>
+
+              <!-- COMPONENT: typography-body -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Transformamos tus fotografías e ideas en lámparas personalizadas que cuentan una historia.</p>
+
+              <div class="pt-gutter-xs">
+                <!-- COMPONENT: button-primary -->
+                <a data-whatsapp-cta data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-gutter-xl py-gutter-md rounded-full transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">PERSONALIZA LA TUYA</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 02 — CÓMO FUNCIONA (MAPA MENTAL ORGÁNICO) -->
+      <section id="como-funciona" class="py-section-sm md:py-section-lg bg-light-secondary text-light-on-secondary">
+        <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl">
+
+          <!-- MAPA MENTAL EN MÓVIL (Diagrama conectado con orden horario: Personaliza -> Paga -> Revisa -> Recibe) -->
+          <div class="md:hidden relative py-gutter-xl">
+            <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 350 680" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <!-- Conexiones radiales suaves desde el centro -->
+              <path d="M 145 300 C 128 265, 114 235, 104 205" stroke="#F8DEC8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></path>
+              <path d="M 205 300 C 222 265, 236 235, 246 205" stroke="#F8DEC8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></path>
+              <path d="M 205 385 C 222 420, 236 450, 246 475" stroke="#F8DEC8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></path>
+              <path d="M 145 385 C 128 420, 114 450, 104 475" stroke="#F8DEC8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></path>
+
+              <!-- Flecha 1 -> 2: Personaliza hacia Realiza tu pago (por arriba en el centro) -->
+              <path d="M 130 34 C 160 18, 195 18, 226 34" stroke="#FAF6F0" stroke-width="1.35" stroke-linecap="round"></path>
+              <path d="M 217 36 L 227 35 L 223 25" stroke="#FAF6F0" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path>
+
+              <!-- Flecha 2 -> 3: Realiza tu pago hacia Revisa tu diseño (por el borde derecho entre nodos) -->
+              <path d="M 326 245 C 344 305, 344 375, 326 430" stroke="#FAF6F0" stroke-width="1.35" stroke-linecap="round"></path>
+              <path d="M 321 420 L 325 431 L 333 424" stroke="#FAF6F0" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path>
+
+              <!-- Flecha 3 -> 4: Revisa tu diseño hacia Recíbela (por abajo en el centro) -->
+              <path d="M 222 644 C 192 660, 158 660, 128 644" stroke="#FAF6F0" stroke-width="1.35" stroke-linecap="round"></path>
+              <path d="M 137 642 L 127 643 L 131 653" stroke="#FAF6F0" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path>
+
+              <!-- Puntos cálidos de acento -->
+              <circle cx="178" cy="22" r="2.5" fill="#F8DEC8"></circle>
+              <circle cx="339" cy="338" r="2.5" fill="#F8DEC8"></circle>
+              <circle cx="175" cy="656" r="2.5" fill="#F8DEC8"></circle>
+            </svg>
+
+            <div class="relative z-10 flex flex-col gap-gutter-xl py-gutter-md">
+              <!-- Fila superior: 1. Personaliza -> 2. Realiza tu pago -->
+              <div class="grid grid-cols-2 gap-gutter-lg items-start">
+                <div class="mindmap-node pr-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary-container block mb-gutter-xs">Personaliza</span>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary text-pretty">Envíanos tu foto con tu frase o dedicatoria.</p>
+                </div>
+                <div class="mindmap-node pl-gutter-xs text-right">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary-container block mb-gutter-xs">Realiza tu pago</span>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary text-pretty">Compártenos tu comprobante de pago.</p>
+                </div>
+              </div>
+
+              <!-- Concepto central -->
+              <div class="my-gutter-sm mx-auto max-w-[240px] bg-light-primary-container/35 rounded-full px-gutter-lg py-gutter-lg text-center border border-light-on-secondary/40">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-secondary text-balance">Así de sencillo es crear la tuya.</h2>
+              </div>
+
+              <!-- Fila inferior: 4. Recíbela <- 3. Revisa tu diseño -->
+              <div class="grid grid-cols-2 gap-gutter-lg items-end">
+                <div class="mindmap-node pr-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary-container block mb-gutter-xs">Recíbela</span>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary text-pretty">En un plazo estimado de 3 a 5 días, fabricaremos tu lámpara y te la enviaremos.</p>
+                </div>
+                <div class="mindmap-node pl-gutter-xs text-right">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary-container block mb-gutter-xs">Revisa tu diseño</span>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary text-pretty">Te compartiremos una propuesta para que puedas revisarla antes de fabricar tu pieza.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MAPA MENTAL EN IPAD Y ESCRITORIO (Rehecho en limpio con tipografía editorial más grande) -->
+          <div class="hidden md:block relative py-gutter-xl min-h-[600px] lg:min-h-[640px]">
+            <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1120 620" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <!-- Halo orgánico sutil alrededor del centro -->
+              <ellipse cx="560" cy="310" rx="185" ry="122" stroke="#F8DEC8" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 5"></ellipse>
+
+              <!-- Conexiones radiales suaves desde el centro hacia los 4 nodos -->
+              <path d="M 390 250 C 330 212, 285 182, 240 155" stroke="#F8DEC8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></path>
+              <path d="M 730 250 C 790 212, 835 182, 880 155" stroke="#F8DEC8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></path>
+              <path d="M 730 370 C 790 408, 835 438, 880 465" stroke="#F8DEC8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></path>
+              <path d="M 390 370 C 330 408, 285 438, 240 465" stroke="#F8DEC8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></path>
+
+              <!-- Flecha 1 -> 2: Personaliza -> Realiza tu pago (arco superior limpio) -->
+              <path d="M 365 72 C 495 28, 625 28, 755 72" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M 744 77 L 756 72 L 748 63" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+
+              <!-- Flecha 2 -> 3: Realiza tu pago -> Revisa tu diseño (arco derecho limpio) -->
+              <path d="M 1015 190 C 1068 265, 1068 355, 1015 430" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M 1011 418 L 1014 431 L 1025 425" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+
+              <!-- Flecha 3 -> 4: Revisa tu diseño -> Recíbela (arco inferior limpio) -->
+              <path d="M 755 548 C 625 592, 495 592, 365 548" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M 376 543 L 364 548 L 372 557" stroke="#FAF6F0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+
+              <!-- Puntos cálidos editoriales -->
+              <circle cx="560" cy="39" r="3.5" fill="#F8DEC8"></circle>
+              <circle cx="1055" cy="310" r="3.5" fill="#F8DEC8"></circle>
+              <circle cx="560" cy="581" r="3.5" fill="#F8DEC8"></circle>
+            </svg>
+
+            <div class="relative z-10 grid grid-cols-12 grid-rows-3 items-center gap-gutter-lg min-h-[560px]">
+              <!-- Nodo 1: Arriba Izquierda (Personaliza) -->
+              <div class="col-span-5 lg:col-span-4 row-start-1 mindmap-node self-start">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-secondary-container mb-gutter-xs">Personaliza</h3>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-secondary max-w-[290px] text-pretty">Envíanos tu foto con tu frase o dedicatoria.</p>
+              </div>
+
+              <!-- Nodo 2: Arriba Derecha (Realiza tu pago) -->
+              <div class="col-span-5 col-start-8 lg:col-span-4 lg:col-start-9 row-start-1 mindmap-node self-start text-right flex flex-col items-end">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-secondary-container mb-gutter-xs">Realiza tu pago</h3>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-secondary max-w-[270px] text-pretty">Compártenos tu comprobante de pago.</p>
+              </div>
+
+              <!-- Concepto Central -->
+              <div class="col-span-6 col-start-4 lg:col-span-4 lg:col-start-5 row-start-2 flex justify-center">
+                <div class="bg-light-primary-container/40 rounded-full px-gutter-xl py-gutter-xl text-center border border-light-on-secondary/40 max-w-[320px]">
+                  <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-secondary text-balance">Así de sencillo es crear la tuya.</h2>
+                </div>
+              </div>
+
+              <!-- Nodo 4: Abajo Izquierda (Recíbela) -->
+              <div class="col-span-5 lg:col-span-4 row-start-3 mindmap-node self-end">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-secondary-container mb-gutter-xs">Recíbela</h3>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-secondary max-w-[310px] text-pretty">En un plazo estimado de 3 a 5 días, fabricaremos tu lámpara y te la enviaremos.</p>
+              </div>
+
+              <!-- Nodo 3: Abajo Derecha (Revisa tu diseño) -->
+              <div class="col-span-5 col-start-8 lg:col-span-4 lg:col-start-9 row-start-3 mindmap-node self-end text-right flex flex-col items-end">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-secondary-container mb-gutter-xs">Revisa tu diseño</h3>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-secondary max-w-[310px] text-pretty">Te compartiremos una propuesta para que puedas revisarla antes de fabricar tu pieza.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN 03 — VIDEO UNBOXING -->
+      <section id="unboxing" class="py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+            <div class="md:col-span-5 md:col-start-2 flex flex-col gap-gutter-md">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Un regalo desde el primer momento.</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">Conoce cada detalle de tu lámpara, desde que llega a tus manos hasta el momento de encenderla.</p>
+            </div>
+
+            <div class="md:col-span-5 flex justify-center">
+              <!-- Contenedor visual vertical 4:5 listo para video real -->
+              <div class="relative w-full max-w-[360px] aspect-[4/5] rounded-md overflow-hidden bg-light-surface-container">
+                <img src="images/image_2.png" alt="Vista previa de unboxing de la lámpara personalizada AC Letreros en su caja lista para regalo" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-light-primary/20 flex flex-col items-center justify-center p-gutter-lg text-center">
+                  <button id="unboxing-play-btn" type="button" aria-label="Reproducir video de unboxing" class="w-16 h-16 rounded-full bg-light-surface text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change flex items-center justify-center cursor-pointer">
+                    <span class="material-symbols-outlined text-[28px] icon-filled" aria-hidden="true">play_arrow</span>
+                  </button>
+                  <p id="unboxing-note" hidden class="mt-gutter-md bg-light-surface text-light-on-surface px-gutter-md py-gutter-sm rounded-sm font-body text-body-md">
+                    <span data-design-text-token="body-md">Contenedor 4:5 preparado para integrar el video real de unboxing.</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 04 — GALERÍA -->
+      <section id="galeria" class="py-section-sm md:py-section-lg bg-light-surface-container-low">
+        <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl">
+          <div class="max-w-xl mb-gutter-xl md:mb-section-sm">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance mb-gutter-sm">Una lámpara. Muchas historias.</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">Cada diseño es distinto porque cada historia también lo es.</p>
+          </div>
+
+          <!-- Composición editorial dinámica (no cuadrícula rígida) -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+            <!-- Categoría 1: PAREJAS (Protagonista a color + referencia grabada) -->
+            <article class="md:col-span-7 flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-12 gap-gutter-md items-end">
+                <div class="col-span-8 rounded-md overflow-hidden bg-light-surface-container">
+                  <img src="images/image_3.png" alt="Lámpara personalizada a color para parejas con luz LED cálida" class="w-full aspect-[3/4] object-cover">
+                </div>
+                <div class="col-span-4 rounded-md overflow-hidden bg-light-surface-container">
+                  <img src="images/image_1.png" alt="Detalle de lámpara grabada en láser para parejas con mensaje personalizado" class="w-full aspect-square object-cover">
+                </div>
+              </div>
+              <div class="pt-gutter-xs">
+                <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-secondary mb-gutter-xs">PAREJAS</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">Fotografías de pareja, momentos especiales y mensajes personalizados.</p>
+              </div>
+            </article>
+
+            <!-- Columna derecha asimétrica: FAMILIAS + NIÑOS -->
+            <div class="md:col-span-5 flex flex-col gap-gutter-xl md:pt-gutter-xl">
+              <!-- Categoría 2: FAMILIAS -->
+              <article class="flex flex-col gap-gutter-md">
+                <div class="rounded-md overflow-hidden bg-light-surface-container">
+                  <img src="images/image_4.png" alt="Lámpara personalizada con fotografía familiar a color en ambiente cálido" class="w-full aspect-[4/3] object-cover">
+                </div>
+                <div>
+                  <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-secondary mb-gutter-xs">FAMILIAS</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Fotografías familiares y recuerdos de las personas más importantes.</p>
+                </div>
+              </article>
+
+              <!-- Categoría 3: NIÑOS -->
+              <article class="flex flex-col gap-gutter-md md:pl-gutter-xl">
+                <div class="rounded-md overflow-hidden bg-light-surface-container">
+                  <img src="images/image_5.png" alt="Lámpara personalizada infantil con ilustración a color y nombre" class="w-full aspect-[3/4] object-cover">
+                </div>
+                <div>
+                  <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-secondary mb-gutter-xs">NIÑOS</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Personajes animados, ilustraciones y diseños personalizados con su nombre.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="mt-gutter-xl md:mt-section-sm flex justify-start md:justify-center">
+            <!-- COMPONENT: button-with-icon -->
+            <a data-whatsapp-cta data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary px-gutter-xl py-gutter-md rounded-full transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">CREAR MI DISEÑO</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 05 — CARACTERÍSTICAS DEL PRODUCTO -->
+      <section id="caracteristicas" class="py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6">
+              <div class="rounded-md overflow-hidden bg-light-surface-container">
+                <img src="images/image_6.png" alt="Detalle de pantalla de acrílico personalizado, base con luz LED, cable de alimentación y caja para regalo" class="w-full aspect-[4/3] object-cover">
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance mb-gutter-sm">Diseñada para destacar.</h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">Cada pieza reúne los elementos necesarios para convertir un recuerdo en un objeto especial.</p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center shrink-0 text-light-secondary">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+                  </span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pantalla de acrílico personalizado</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Con tu fotografía, ilustración o diseño favorito.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center shrink-0 text-light-secondary">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lightbulb</span>
+                  </span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Luz LED integrada</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Iluminación pensada para destacar cada detalle del diseño.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center shrink-0 text-light-secondary">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">power</span>
+                  </span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Cable de alimentación</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Listo para conectar y encender tu lámpara donde quieras.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center shrink-0 text-light-secondary">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">redeem</span>
+                  </span>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Caja lista para regalo</h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Presentación cuidada y lista para entregar desde que llega.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-light-surface-container-low rounded-md px-gutter-md py-gutter-md flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0" aria-hidden="true">mail</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">¿Es un regalo? Puedes añadir una tarjeta con un mensaje especial.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 06 — TU PEDIDO (Contraste cálido con tipografía clara) -->
+      <section id="tu-pedido" class="py-section-sm md:py-section-lg bg-light-primary-container text-light-on-primary-container">
+        <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl">
+          <div class="max-w-xl mb-gutter-xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary-container text-balance">Tu pedido, en tres momentos.</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Bloque 1: PERSONALIZA -->
+            <div class="bg-light-secondary rounded-md p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-[26px] text-light-secondary-container" aria-hidden="true">photo_library</span>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-secondary">PERSONALIZA</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary/90 text-pretty">Envíanos tu foto con tu frase o dedicatoria.</p>
+            </div>
+
+            <!-- Bloque 2: PAGOS -->
+            <div class="bg-light-secondary rounded-md p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-[26px] text-light-secondary-container" aria-hidden="true">receipt_long</span>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-secondary">PAGOS</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary/90 text-pretty">Compártenos tu comprobante de pago.</p>
+            </div>
+
+            <!-- Bloque 3: RECIBE -->
+            <div class="bg-light-secondary rounded-md p-gutter-lg flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-[26px] text-light-secondary-container" aria-hidden="true">local_shipping</span>
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-secondary">RECIBE</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary/90 text-pretty">En un plazo estimado de 3 a 5 días, te compartiremos el diseño antes de fabricar tu pieza y enviártela.</p>
+            </div>
+          </div>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container/85 mt-gutter-lg max-w-prose">
+            El plazo de 3 a 5 días es un tiempo estimado de preparación y fabricación, sujeto al tránsito del servicio de paquetería.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 07 — RESEÑAS (Slider horizontal con foto, estrellas, opinión, fecha y nombre) -->
+      <section id="resenas" class="py-section-sm md:py-section-lg">
+        <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Lo que dicen quienes ya la recibieron.</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary">Marcadores de posición · Reseñas reales próximamente</span>
+            </div>
+
+            <div class="hidden md:flex items-center gap-gutter-sm">
+              <button id="reviews-prev" type="button" aria-label="Reseña anterior" class="w-10 h-10 rounded-full bg-light-surface-container-low hover:bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center transition-colors duration-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+              </button>
+              <button id="reviews-next" type="button" aria-label="Siguiente reseña" class="w-10 h-10 rounded-full bg-light-surface-container-low hover:bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center transition-colors duration-state-change cursor-pointer">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Slider horizontal -->
+          <div id="reviews-slider" class="flex overflow-x-auto snap-x snap-mandatory gap-gutter-lg pb-gutter-md no-scrollbar">
+            <!-- Card de reseña 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-[82vw] sm:w-[320px] md:w-[340px] lg:w-[360px] shrink-0 snap-start bg-light-surface-container-low rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="images/image_7.png" alt="Ejemplo visual de entrega de lámpara personalizada" class="w-full aspect-[4/3] object-cover">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex items-center gap-gutter-xs text-accent" aria-label="Calificación de 5 estrellas">
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                    </div>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Ejemplo · Nov 2026</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    [Marcador de posición: Aquí se mostrará la opinión real del cliente sobre la atención, la revisión del diseño y la calidad de la lámpara.]
+                  </p>
+                </div>
+              </div>
+              <header class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant mx-gutter-lg px-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Nombre del cliente (Ejemplo)</h3>
+              </header>
+            </article>
+
+            <!-- Card de reseña 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-[82vw] sm:w-[320px] md:w-[340px] lg:w-[360px] shrink-0 snap-start bg-light-surface-container-low rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="images/image_3.png" alt="Ejemplo visual de entrega de lámpara personalizada para pareja" class="w-full aspect-[4/3] object-cover">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex items-center gap-gutter-xs text-accent" aria-label="Calificación de 5 estrellas">
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                    </div>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Ejemplo · Nov 2026</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    [Marcador de posición: Aquí se mostrará el testimonio real de entrega sobre el empaque para regalo y el encendido de la pieza.]
+                  </p>
+                </div>
+              </div>
+              <header class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant mx-gutter-lg px-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Nombre del cliente (Ejemplo)</h3>
+              </header>
+            </article>
+
+            <!-- Card de reseña 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-[82vw] sm:w-[320px] md:w-[340px] lg:w-[360px] shrink-0 snap-start bg-light-surface-container-low rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="images/image_4.png" alt="Ejemplo visual de entrega de lámpara personalizada familiar" class="w-full aspect-[4/3] object-cover">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex items-center gap-gutter-xs text-accent" aria-label="Calificación de 5 estrellas">
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                    </div>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Ejemplo · Dic 2026</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    [Marcador de posición: Aquí se mostrará el comentario real del cliente sobre su experiencia de compra por WhatsApp.]
+                  </p>
+                </div>
+              </div>
+              <header class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant mx-gutter-lg px-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Nombre del cliente (Ejemplo)</h3>
+              </header>
+            </article>
+
+            <!-- Card de reseña 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-[82vw] sm:w-[320px] md:w-[340px] lg:w-[360px] shrink-0 snap-start bg-light-surface-container-low rounded-md overflow-hidden flex flex-col justify-between">
+              <div>
+                <img src="images/image_2.png" alt="Ejemplo visual de entrega y empaque de lámpara personalizada" class="w-full aspect-[4/3] object-cover">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <div class="flex items-center gap-gutter-xs text-accent" aria-label="Calificación de 5 estrellas">
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                      <span class="material-symbols-outlined text-[18px] icon-filled" aria-hidden="true">star</span>
+                    </div>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Ejemplo · Dic 2026</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    [Marcador de posición: Aquí se mostrará la reseña real con foto de entrega de un pedido recibido.]
+                  </p>
+                </div>
+              </div>
+              <header class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant mx-gutter-lg px-0">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Nombre del cliente (Ejemplo)</h3>
+              </header>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CIERRE / CTA FINAL -->
+      <section class="py-section-lg bg-light-primary-container text-light-on-primary-container">
+        <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl text-center flex flex-col items-center gap-gutter-lg">
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary-container text-balance max-w-2xl">Tu historia merece una lámpara.</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container/85 max-w-prose text-pretty">Elige tu fotografía, piensa en ese detalle especial y nosotros nos encargamos del resto.</p>
+
+          <div class="pt-gutter-sm">
+            <a data-whatsapp-cta href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface text-light-primary hover:bg-light-secondary-container active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-surface px-gutter-xl py-gutter-md rounded-full transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">PERSONALIZAR MI LÁMPARA</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA DISCRETO -->
+    <footer class="bg-light-primary text-light-on-primary pt-gutter-xl pb-24 sm:py-gutter-xl">
+      <div class="max-w-[1200px] mx-auto px-page-margin md:px-gutter-xl sm:pr-56 md:pr-56 flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <img src="assets/logo.png" alt="AC Letreros" class="h-5 w-auto object-contain">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container/80 text-center sm:text-right">
+          Lámparas personalizadas de acrílico con luz LED · Pedidos vía WhatsApp
+        </p>
+      </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a data-whatsapp-cta href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="Iniciar pedido por WhatsApp" class="fixed bottom-gutter-lg right-gutter-lg z-40 inline-flex items-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container border border-light-outline-variant px-gutter-lg py-gutter-md rounded-full shadow-lg transition-colors duration-state-change ease-state-change">
+      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">WhatsApp</span>
+    </a>
+
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+
+
+</body></html>
